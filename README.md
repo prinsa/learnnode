@@ -1,1 +1,1 @@
-#the file related to ;learnong c ode
+#the file related to learnong node js code
